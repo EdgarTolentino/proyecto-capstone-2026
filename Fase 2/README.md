@@ -8,6 +8,7 @@ Evaluación de avance en **S10**. Entrega final en **S15**. Es la fase larga y l
 | Archivo | Qué es |
 |---|---|
 | `Apellido_Nombre_2.1_APT122_DiarioReflexionFase2.docx` | Diario de reflexión |
+| `Apellido_Nombre_2.2_APT122_AutoevaluacionAvanceFase2.docx` | Autoevaluación del informe de avance (formativa, 0 %) |
 
 ### Grupales
 | Archivo | Qué es |
